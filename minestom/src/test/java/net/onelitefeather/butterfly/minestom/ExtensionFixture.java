@@ -52,6 +52,13 @@ final class ExtensionFixture {
     }
 
     /**
+     * Creates a connection without connecting it, so the caller can track its incoming packets before it joins.
+     */
+    TestConnection createConnection(UUID uuid, String name) {
+        return env.createConnection(new GameProfile(uuid, name));
+    }
+
+    /**
      * Connects and spawns a player, keeping the connection so the test can track its incoming packets.
      */
     SpawnedPlayer spawnConnection(UUID uuid, String name) {
