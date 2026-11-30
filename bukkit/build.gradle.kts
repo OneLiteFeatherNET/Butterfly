@@ -18,10 +18,21 @@ dependencies {
     compileOnly(libs.paper)
     // Tests
     testImplementation(platform(libs.mycelium.bom))
+    testImplementation(libs.luckperms.api)
     testImplementation(libs.paper)
     testImplementation(libs.junit.api)
     testImplementation(libs.junit.platform.launcher)
     testRuntimeOnly(libs.junit.engine)
+}
+
+// The Paper API is built against Adventure 4.26.x, but the test BOM pins Adventure 5.x; the Paper Player
+// interface cannot be proxied without the Adventure types it references, so the test runtime uses the Paper version.
+configurations.testRuntimeClasspath {
+    resolutionStrategy.eachDependency {
+        if (requested.group == "net.kyori" && requested.name.startsWith("adventure-")) {
+            useVersion("4.26.1")
+        }
+    }
 }
 
 java {
