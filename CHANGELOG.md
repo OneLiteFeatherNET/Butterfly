@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.1.2](https://github.com/OneLiteFeatherNET/Butterfly/compare/v2.1.1...v2.1.2) (2026-11-30)
+
+
+### Bug Fixes
+
+* **bukkit:** set the tab list name only after the client knows the player ([#152](https://github.com/OneLiteFeatherNET/Butterfly/issues/152)) ([716ffca](https://github.com/OneLiteFeatherNET/Butterfly/commit/716ffca2d1a8265aeba78b0b94065de7fb9d17b7))
+* **deps:** update dependency net.luckperms:api to v6 ([#124](https://github.com/OneLiteFeatherNET/Butterfly/issues/124)) ([e65dbb0](https://github.com/OneLiteFeatherNET/Butterfly/commit/e65dbb00d2ce16e4d72e415f13763d504375aa98))
+* **deps:** update dependency net.luckperms:api to v6.0.2 ([#149](https://github.com/OneLiteFeatherNET/Butterfly/issues/149)) ([94fdfd6](https://github.com/OneLiteFeatherNET/Butterfly/commit/94fdfd6bebe1e8cf14d76139c997b7e8a47fd137))
+
 ## [2.1.1](https://github.com/OneLiteFeatherNET/Butterfly/compare/v2.1.0...v2.1.1) (2026-10-29)
 
 
