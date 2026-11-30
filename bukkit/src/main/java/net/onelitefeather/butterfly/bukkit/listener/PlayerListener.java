@@ -14,27 +14,33 @@ import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerJoinEvent;
-import org.bukkit.event.player.PlayerLoginEvent;
 
 import java.util.UUID;
 
 public final class PlayerListener implements Listener {
 
-    private final ButterflySettings settings;
-
-    public PlayerListener(ButterflySettings settings) {
-        this.settings = settings;
+    /**
+     * Runs a task for a player once the server has finished placing that player.
+     */
+    @FunctionalInterface
+    public interface AfterJoin {
+        void schedule(Player player, Runnable task);
     }
 
-    @EventHandler(priority = EventPriority.LOWEST)
-    public void handlePlayerLogin(PlayerLoginEvent event) {
-        LuckPermsAPI.luckPermsAPI().setDisplayName(LuckPermsAPI.luckPermsAPI().getUser(event.getPlayer().getUniqueId()));
+    private final ButterflySettings settings;
+    private final AfterJoin afterJoin;
+
+    public PlayerListener(ButterflySettings settings, AfterJoin afterJoin) {
+        this.settings = settings;
+        this.afterJoin = afterJoin;
     }
 
     @EventHandler(priority = EventPriority.LOWEST)
     public void handlePlayerJoin(PlayerJoinEvent event) {
-        Player player = event.getPlayer();
-        LuckPermsAPI.luckPermsAPI().setDisplayName(LuckPermsAPI.luckPermsAPI().getUser(player.getUniqueId()));
+        UUID uuid = event.getPlayer().getUniqueId();
+        // Paper sends the joining player's tab list entry only after PlayerJoinEvent, so a display name update
+        // sent during the event reaches clients that do not know the player yet. Apply it on the next tick instead.
+        afterJoin.schedule(event.getPlayer(), () -> LuckPermsAPI.luckPermsAPI().setDisplayName(LuckPermsAPI.luckPermsAPI().getUser(uuid)));
     }
 
     @EventHandler
