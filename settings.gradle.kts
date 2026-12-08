@@ -34,7 +34,7 @@ dependencyResolutionManagement {
             version("shadow", "9.6.1")
             version("avaje-config", "5.2")
             version("slf4j", "2.0.20")
-            version("mycelium-bom", "1.9.0")
+            version("mycelium-bom", "1.9.1")
             version("luckperms.api", "6.0.2")
             version("minestom-extensions", "2.2.0")
             // must match the Minestom version resolved through the BOMs (Env lives in this artifact)
