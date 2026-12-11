@@ -1,5 +1,15 @@
 # Changelog
 
+## [2.1.3](https://github.com/OneLiteFeatherNET/Butterfly/compare/v2.1.2...v2.1.3) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.8.10 ([#156](https://github.com/OneLiteFeatherNET/Butterfly/issues/156)) ([2914595](https://github.com/OneLiteFeatherNET/Butterfly/commit/29145950055893f09c87d0dd67ab7bc49cb50806))
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.8.11 ([#157](https://github.com/OneLiteFeatherNET/Butterfly/issues/157)) ([baf4d2c](https://github.com/OneLiteFeatherNET/Butterfly/commit/baf4d2c70b029d499bbe41c9a34c42f10f18ee9c))
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.9.0 ([#159](https://github.com/OneLiteFeatherNET/Butterfly/issues/159)) ([d75e0d0](https://github.com/OneLiteFeatherNET/Butterfly/commit/d75e0d0b2043eafaa7406a3e8e5f69a7d2040d09))
+* **deps:** update dependency net.onelitefeather:mycelium-bom to v1.9.1 ([#160](https://github.com/OneLiteFeatherNET/Butterfly/issues/160)) ([f068867](https://github.com/OneLiteFeatherNET/Butterfly/commit/f0688672197da3b9e07f5de54cf42251cfd314c8))
+
 ## [2.1.2](https://github.com/OneLiteFeatherNET/Butterfly/compare/v2.1.1...v2.1.2) (2026-11-30)
 
 
