@@ -30,7 +30,7 @@ dependencyResolutionManagement {
         create("libs") {
             version("paper", "26.1.2.build.+")
             version("plugin.yml", "0.6.0")
-            version("run-paper", "3.1.0")
+            version("run-paper", "3.2.0")
             version("shadow", "9.6.1")
             version("avaje-config", "5.2")
             version("slf4j", "2.0.20")
